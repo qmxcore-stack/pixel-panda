@@ -17,6 +17,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     ctaText: 'TEMPAH SERVIS SEKARANG',
     ctaBg: 'bg-blue-600 hover:bg-blue-500',
     demoImage: 'https://kitkecemasanhomeopathy.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-17-2026-01_28_21-PM.png',
+    liveUrl: 'https://airproaircond.netlify.app',
     mockupData: {
       headerTitle: 'AIRPRO SERVICES',
       subTitle: 'Professional Air Conditioning Service, Repair & Installation',
@@ -48,6 +49,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     ctaText: 'BELI SAMBAL SEKARANG',
     ctaBg: 'bg-red-600 hover:bg-red-500',
     demoImage: 'https://kitkecemasanhomeopathy.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-17-2026-01_29_14-PM.png',
+    liveUrl: 'https://dapurbonda.netlify.app',
     mockupData: {
       headerTitle: 'SAMBAL DAPUR BONDA',
       subTitle: 'Warisan Masakan Ibu Dalam Setiap Suapan',
@@ -79,6 +81,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     ctaText: 'DAPATKAN PAWCARE',
     ctaBg: 'bg-emerald-600 hover:bg-emerald-500',
     demoImage: 'https://kitkecemasanhomeopathy.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-17-2026-01_32_57-PM.png',
+    liveUrl: 'https://thepawcare.netlify.app',
     mockupData: {
       headerTitle: 'PAWCARE TREATMENT',
       subTitle: 'Spray Rawatan Kurap Kucing Berkesan & Selamat',
@@ -110,6 +113,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     ctaText: 'BOOK INSPECTION',
     ctaBg: 'bg-amber-600 hover:bg-amber-500',
     demoImage: 'https://kitkecemasanhomeopathy.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-17-2026-01_41_06-PM.png',
+    liveUrl: 'https://homedefectinspect.netlify.app',
     mockupData: {
       headerTitle: 'DEFECTINSPECT MALAYSIA',
       subTitle: 'Pemeriksaan Profesional Untuk Rumah & Bangunan Anda',
@@ -141,6 +145,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     ctaText: 'LIHAT MENU PASTRY',
     ctaBg: 'bg-pink-600 hover:bg-pink-500',
     demoImage: 'https://kitkecemasanhomeopathy.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-17-2026-01_43_00-PM.png',
+    liveUrl: 'https://lecraquelin.netlify.app',
     mockupData: {
       headerTitle: 'LE CRAQUELIN BAKEHOUSE',
       subTitle: 'Premium Artisanal Choux Pastry',
@@ -172,6 +177,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     ctaText: 'BOOK SLOT SEKARANG',
     ctaBg: 'bg-purple-600 hover:bg-purple-500',
     demoImage: 'https://kitkecemasanhomeopathy.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-17-2026-01_45_15-PM.png',
+    liveUrl: 'https://siamnoir.netlify.app',
     mockupData: {
       headerTitle: 'SIAM NOIR SPA',
       subTitle: 'Thai Spa & Massage Eksklusif',
@@ -203,6 +209,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     ctaText: 'SEWA KERETA SEKARANG',
     ctaBg: 'bg-amber-600 hover:bg-amber-500',
     demoImage: 'https://kitkecemasanhomeopathy.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-19-2026-04_31_22-AM.png',
+    liveUrl: 'https://www.drivejer.com',
     mockupData: {
       headerTitle: 'DRIVE JER CAR RENTAL',
       subTitle: 'Sewa Kereta Semudah A B C Di Seluruh Malaysia',
@@ -234,6 +241,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     ctaText: 'DAPATKAN EBOOK SEKARANG',
     ctaBg: 'bg-blue-600 hover:bg-blue-500',
     demoImage: 'https://kitkecemasanhomeopathy.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-17-2026-01_51_52-PM.png',
+    liveUrl: 'https://homeopathy50.netlify.app',
     mockupData: {
       headerTitle: 'EBOOK HOMEOPATHY 5.0',
       subTitle: 'Rahsia Rawatan Alternatif Keluarga Secara Semulajadi',
@@ -265,6 +273,7 @@ export const PORTFOLIO_ITEMS: PortfolioItem[] = [
     ctaText: 'TEMPAH SERVIS GAJET SEKARANG',
     ctaBg: 'bg-cyan-600 hover:bg-cyan-500',
     demoImage: 'https://kitkecemasanhomeopathy.com/wp-content/uploads/2026/09/ChatGPT-Image-Sep-18-2026-10_27_07-PM.png',
+    liveUrl: 'https://gadgetfixmobile.netlify.app',
     mockupData: {
       headerTitle: 'GADGETFIX MALAYSIA',
       subTitle: 'Pusat Pakar Servis & Baiki Smartphone Serta Gajet Anda',

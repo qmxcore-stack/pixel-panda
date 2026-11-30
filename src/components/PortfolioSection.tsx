@@ -8,7 +8,8 @@ import {
   HeartPulse,
   Car,
   Book,
-  ArrowRight
+  ArrowRight,
+  ExternalLink
 } from 'lucide-react';
 
 interface PortfolioSectionProps {
@@ -120,19 +121,37 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({
 
                 {/* Bottom Card Info */}
                 <div className="flex items-center justify-between p-4 md:p-6 mt-auto">
-                  <div className="pr-3 sm:pr-4">
+                  <div className="pr-3 sm:pr-4 min-w-0">
                     <h3 className="text-lg sm:text-xl md:text-2xl font-bold text-white mb-1 sm:mb-1.5 group-hover:text-cyan-400 transition-colors line-clamp-1">
                       {item.title}
                     </h3>
                     <p className="text-[10px] md:text-xs font-semibold text-slate-400 uppercase tracking-wider md:tracking-[0.15em] line-clamp-1">
                       {item.badge}
                     </p>
+                    <a
+                      href={item.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={(e) => e.stopPropagation()}
+                      className="inline-flex items-center gap-1.5 mt-1.5 text-xs font-medium text-cyan-400 hover:text-cyan-300 transition-colors truncate max-w-full"
+                    >
+                      <ExternalLink className="w-3 h-3 shrink-0" />
+                      <span className="truncate">{item.liveUrl.replace(/^https?:\/\//, '')}</span>
+                    </a>
                   </div>
                   
                   {/* Circular Arrow Button */}
-                  <div className="w-10 h-10 md:w-12 md:h-12 rounded-full border border-slate-700 md:border-2 flex items-center justify-center text-white group-hover:bg-white group-hover:text-slate-950 group-hover:border-white transition-all duration-300 shrink-0">
+                  <a
+                    href={item.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    onClick={(e) => e.stopPropagation()}
+                    aria-label={`Lawat website ${item.title}`}
+                    title={`Lawat ${item.liveUrl.replace(/^https?:\/\//, '')}`}
+                    className="w-10 h-10 md:w-12 md:h-12 rounded-full border border-slate-700 md:border-2 flex items-center justify-center text-white group-hover:bg-white group-hover:text-slate-950 group-hover:border-white transition-all duration-300 shrink-0"
+                  >
                     <ArrowRight className="w-4 h-4 md:w-5 md:h-5" />
-                  </div>
+                  </a>
                 </div>
               </div>
             );

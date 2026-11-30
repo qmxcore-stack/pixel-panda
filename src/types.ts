@@ -10,6 +10,7 @@ export interface PortfolioItem {
   ctaBg: string;
   imageUrl?: string;
   demoImage?: string;
+  liveUrl: string;
   mockupData: {
     headerTitle: string;
     subTitle: string;

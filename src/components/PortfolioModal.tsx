@@ -171,6 +171,16 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({ item, onClose, o
 
             {/* Modal Bottom Action Button */}
             <div className="pt-4 border-t border-slate-800 flex flex-col sm:flex-row gap-3">
+              <a
+                href={item.liveUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="py-3.5 px-5 rounded-xl bg-cyan-500/10 hover:bg-cyan-500/20 border border-cyan-500/40 text-cyan-300 hover:text-cyan-200 font-bold text-xs sm:text-sm uppercase tracking-wider flex items-center justify-center gap-2 transition-all active:scale-95"
+              >
+                <ExternalLink className="w-4 h-4 shrink-0" />
+                <span>Lihat Website</span>
+              </a>
+
               <button
                 onClick={() => {
                   onClose();
