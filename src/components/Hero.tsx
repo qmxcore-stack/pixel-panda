@@ -21,12 +21,18 @@ export const Hero: React.FC<HeroProps> = ({ onOpenWhatsApp, onOpenPortfolioModal
     <section id="hero" className="relative pt-16 sm:pt-20 overflow-hidden bg-[#090e1a]">
       {/* Full Page Hero Image */}
       <div className="w-full relative flex justify-center items-center">
-        <img
-          src="https://kitkecemasanhomeopathy.com/wp-content/uploads/2026/09/file_000000000acc81fab08e4270db73008a.png"
-          alt="Pixel Panda Hero"
-          className="w-full h-auto block"
-          referrerPolicy="no-referrer"
-        />
+        <picture className="w-full block">
+          <source
+            media="(min-width: 768px)"
+            srcSet="https://kitkecemasanhomeopathy.com/wp-content/uploads/2026/12/Gemini_Generated_Image_fe619a5aa8d3eafc-scaled.jpeg"
+          />
+          <img
+            src="https://kitkecemasanhomeopathy.com/wp-content/uploads/2026/09/file_000000000acc81fab08e4270db73008a.png"
+            alt="Pixel Panda Hero"
+            className="w-full h-auto block"
+            referrerPolicy="no-referrer"
+          />
+        </picture>
       </div>
 
       {/* Premium Minimalist WhatsApp CTA Button */}
