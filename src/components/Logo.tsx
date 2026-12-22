@@ -8,15 +8,15 @@ interface LogoProps {
 
 export const Logo: React.FC<LogoProps> = ({ className = '', size = 'md' }) => {
   const logoHeights = {
-    sm: 'h-[40px] sm:h-[48px]',
-    md: 'h-[56px] sm:h-[72px]',
-    lg: 'h-[80px] sm:h-[100px]',
+    sm: 'h-[20px] sm:h-[24px]',
+    md: 'h-[28px] sm:h-[36px]',
+    lg: 'h-[40px] sm:h-[50px]',
   };
 
   return (
     <div className={`flex items-center select-none ${className}`}>
       <img
-        src="https://kitkecemasanhomeopathy.com/wp-content/uploads/2026/08/ChatGPT-Image-Aug-22-2026-12_36_55-AM.png"
+        src="https://kitkecemasanhomeopathy.com/wp-content/uploads/2026/12/Gemini_Generated_Image_156a2b71c3371985-1.png"
         alt="PIXEL PANDA"
         className={`${logoHeights[size]} w-auto object-contain brightness-105 contrast-105 drop-shadow-md transition-transform group-hover:scale-105`}
         referrerPolicy="no-referrer"
