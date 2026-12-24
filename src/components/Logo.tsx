@@ -1,4 +1,6 @@
 import React from 'react';
+import { SITE_MEDIA } from '../assets/media';
+import { ReliableImage } from './ReliableImage';
 
 interface LogoProps {
   className?: string;
@@ -15,11 +17,20 @@ export const Logo: React.FC<LogoProps> = ({ className = '', size = 'md' }) => {
 
   return (
     <div className={`flex items-center select-none ${className}`}>
-      <img
-        src="https://kitkecemasanhomeopathy.com/wp-content/uploads/2026/12/Gemini_Generated_Image_156a2b71c3371985-1.png"
+      <ReliableImage
+        src={SITE_MEDIA.logo.fallback}
+        webpSrc={SITE_MEDIA.logo.webp}
+        remoteFallbackSrc={SITE_MEDIA.logo.remoteFallback}
         alt="PIXEL PANDA"
+        width={SITE_MEDIA.logo.width}
+        height={SITE_MEDIA.logo.height}
+        priority
         className={`${logoHeights[size]} w-auto object-contain brightness-105 contrast-105 drop-shadow-md transition-transform group-hover:scale-105`}
-        referrerPolicy="no-referrer"
+        fallbackNode={
+          <span className="font-black tracking-tight text-white text-lg sm:text-xl">
+            PIXEL <span className="text-emerald-400">PANDA</span>
+          </span>
+        }
       />
     </div>
   );

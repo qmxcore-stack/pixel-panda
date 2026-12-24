@@ -10,6 +10,10 @@ export interface PortfolioItem {
   ctaBg: string;
   imageUrl?: string;
   demoImage?: string;
+  demoImageWebp?: string;
+  demoImageRemoteFallback?: string;
+  demoImageWidth?: number;
+  demoImageHeight?: number;
   liveUrl: string;
   mockupData: {
     headerTitle: string;
@@ -46,6 +50,10 @@ export interface ReviewItem {
   rating: number;
   comment: string;
   avatar: string;
+  avatarWebp?: string;
+  avatarRemoteFallback?: string;
+  avatarWidth?: number;
+  avatarHeight?: number;
   conversionBoost: string;
 }
 

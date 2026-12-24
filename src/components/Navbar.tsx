@@ -1,6 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { Home, Briefcase, Gem, Crosshair, Tag, Menu, X, ChevronRight, MessageCircle } from 'lucide-react';
 import { Logo } from './Logo';
+import { SITE_MEDIA } from '../assets/media';
+import { ReliableImage } from './ReliableImage';
 
 interface NavbarProps {
   onOpenWhatsApp: (defaultMessage?: string) => void;
@@ -62,11 +64,16 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenWhatsApp }) => {
                 onClick={() => onOpenWhatsApp('Saya nak konsultasi percuma bina landing page')}
                 className="flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-emerald-600 via-emerald-500 to-green-500 hover:from-emerald-500 hover:to-green-400 text-white font-black text-xs uppercase tracking-wider shadow-md shadow-emerald-950/40 hover:scale-105 active:scale-95 transition-all cursor-pointer border border-emerald-400/40"
               >
-                <img 
-                  src="https://lh3.googleusercontent.com/d/1c5Q15sT_lzSoaNobObm2_a2grEavkpXX" 
-                  alt="WhatsApp Logo" 
+                <ReliableImage
+                  src={SITE_MEDIA.whatsappIcon.fallback}
+                  webpSrc={SITE_MEDIA.whatsappIcon.webp}
+                  remoteFallbackSrc={SITE_MEDIA.whatsappIcon.remoteFallback}
+                  alt="WhatsApp Logo"
+                  width={SITE_MEDIA.whatsappIcon.width}
+                  height={SITE_MEDIA.whatsappIcon.height}
+                  loading="eager"
+                  pictureClassName="w-4 h-4 shrink-0 block"
                   className="w-4 h-4 object-contain rounded-full shrink-0"
-                  referrerPolicy="no-referrer"
                 />
                 <span>KONSULTASI PERCUMA</span>
               </button>

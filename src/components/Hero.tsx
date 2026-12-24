@@ -10,6 +10,8 @@ import {
   X
 } from 'lucide-react';
 import { PortfolioItem } from '../types';
+import { SITE_MEDIA } from '../assets/media';
+import { ReliableImage } from './ReliableImage';
 
 interface HeroProps {
   onOpenWhatsApp: (message?: string) => void;
@@ -21,18 +23,26 @@ export const Hero: React.FC<HeroProps> = ({ onOpenWhatsApp, onOpenPortfolioModal
     <section id="hero" className="relative pt-16 sm:pt-20 overflow-hidden bg-[#090e1a]">
       {/* Full Page Hero Image */}
       <div className="w-full relative flex justify-center items-center">
-        <picture className="w-full block">
-          <source
-            media="(min-width: 768px)"
-            srcSet="https://kitkecemasanhomeopathy.com/wp-content/uploads/2026/12/Gemini_Generated_Image_fe619a5aa8d3eafc-scaled.jpeg"
-          />
-          <img
-            src="https://kitkecemasanhomeopathy.com/wp-content/uploads/2026/09/file_000000000acc81fab08e4270db73008a.png"
-            alt="Pixel Panda Hero"
-            className="w-full h-auto block"
-            referrerPolicy="no-referrer"
-          />
-        </picture>
+        <ReliableImage
+          src={SITE_MEDIA.heroMobile.fallback}
+          webpSrc={SITE_MEDIA.heroMobile.webp}
+          remoteFallbackSrc={SITE_MEDIA.heroMobile.remoteFallback}
+          responsiveSources={[
+            {
+              media: '(min-width: 768px)',
+              webpSrc: SITE_MEDIA.heroDesktop.webp,
+              fallbackSrc: SITE_MEDIA.heroDesktop.fallback,
+              width: SITE_MEDIA.heroDesktop.width,
+              height: SITE_MEDIA.heroDesktop.height,
+            },
+          ]}
+          alt="Pixel Panda Hero"
+          width={SITE_MEDIA.heroMobile.width}
+          height={SITE_MEDIA.heroMobile.height}
+          priority
+          pictureClassName="w-full block"
+          className="w-full h-auto block"
+        />
       </div>
 
       {/* Premium Minimalist WhatsApp CTA Button */}
@@ -45,11 +55,16 @@ export const Hero: React.FC<HeroProps> = ({ onOpenWhatsApp, onOpenPortfolioModal
           <div className="flex items-center gap-2.5 sm:gap-4 text-left min-w-0">
             {/* White WhatsApp Icon inside Glassmorphism Circle */}
             <div className="w-12 h-12 sm:w-[56px] sm:h-[56px] rounded-full bg-gradient-to-br from-white/30 to-white/5 border border-white/40 flex items-center justify-center shrink-0 shadow-[inset_0_2px_10px_rgba(255,255,255,0.7),0_4px_10px_rgba(0,0,0,0.1)] group-hover:scale-105 transition-transform duration-300 overflow-hidden p-2 sm:p-2.5 relative">
-              <img 
-                src="https://lh3.googleusercontent.com/d/1c5Q15sT_lzSoaNobObm2_a2grEavkpXX" 
-                alt="WhatsApp Logo" 
+              <ReliableImage
+                src={SITE_MEDIA.whatsappIcon.fallback}
+                webpSrc={SITE_MEDIA.whatsappIcon.webp}
+                remoteFallbackSrc={SITE_MEDIA.whatsappIcon.remoteFallback}
+                alt="WhatsApp Logo"
+                width={SITE_MEDIA.whatsappIcon.width}
+                height={SITE_MEDIA.whatsappIcon.height}
+                loading="eager"
+                pictureClassName="w-full h-full block"
                 className="w-full h-full object-contain drop-shadow-md"
-                referrerPolicy="no-referrer"
               />
             </div>
 

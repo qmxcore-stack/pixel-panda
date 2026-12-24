@@ -1,6 +1,8 @@
 import React, { useState } from 'react';
 import { X, User, Briefcase } from 'lucide-react';
 import confetti from 'canvas-confetti';
+import { SITE_MEDIA } from '../assets/media';
+import { ReliableImage } from './ReliableImage';
 
 interface WhatsAppModalProps {
   isOpen: boolean;
@@ -48,11 +50,16 @@ ${defaultMessage ? `\n(Rujukan: ${defaultMessage})` : ''}`;
         <div className="flex items-center justify-between pb-4 border-b border-slate-800 mb-6">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-xl overflow-hidden shrink-0 border border-emerald-500/30">
-              <img 
-                src="https://lh3.googleusercontent.com/d/1c5Q15sT_lzSoaNobObm2_a2grEavkpXX" 
-                alt="WhatsApp Logo" 
+              <ReliableImage
+                src={SITE_MEDIA.whatsappIcon.fallback}
+                webpSrc={SITE_MEDIA.whatsappIcon.webp}
+                remoteFallbackSrc={SITE_MEDIA.whatsappIcon.remoteFallback}
+                alt="WhatsApp Logo"
+                width={SITE_MEDIA.whatsappIcon.width}
+                height={SITE_MEDIA.whatsappIcon.height}
+                loading="eager"
+                pictureClassName="w-full h-full block"
                 className="w-full h-full object-cover"
-                referrerPolicy="no-referrer"
               />
             </div>
             <div>
@@ -127,11 +134,16 @@ ${defaultMessage ? `\n(Rujukan: ${defaultMessage})` : ''}`;
               type="submit"
               className="w-full py-3 rounded-xl bg-gradient-to-r from-emerald-600 via-green-500 to-emerald-600 hover:from-emerald-500 hover:to-green-400 text-white font-bold text-xs uppercase tracking-wide shadow-lg shadow-emerald-600/30 flex items-center justify-center gap-2 cursor-pointer transition-transform active:scale-95"
             >
-              <img 
-                src="https://lh3.googleusercontent.com/d/1c5Q15sT_lzSoaNobObm2_a2grEavkpXX" 
-                alt="WhatsApp Icon" 
+              <ReliableImage
+                src={SITE_MEDIA.whatsappIcon.fallback}
+                webpSrc={SITE_MEDIA.whatsappIcon.webp}
+                remoteFallbackSrc={SITE_MEDIA.whatsappIcon.remoteFallback}
+                alt="WhatsApp Icon"
+                width={SITE_MEDIA.whatsappIcon.width}
+                height={SITE_MEDIA.whatsappIcon.height}
+                loading="eager"
+                pictureClassName="w-4 h-4 shrink-0 block"
                 className="w-4 h-4 object-contain rounded-full shrink-0"
-                referrerPolicy="no-referrer"
               />
               <span>Hantar Pesanan</span>
             </button>

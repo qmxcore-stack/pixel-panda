@@ -10,6 +10,7 @@ import {
   Book,
   ArrowRight
 } from 'lucide-react';
+import { ReliableImage } from './ReliableImage';
 
 interface PortfolioSectionProps {
   onSelectPortfolio: (item: PortfolioItem) => void;
@@ -103,11 +104,23 @@ export const PortfolioSection: React.FC<PortfolioSectionProps> = ({
                 <div className="relative aspect-square sm:aspect-auto sm:h-64 md:h-80 w-full overflow-hidden bg-slate-950">
                   {/* Image */}
                   {item.demoImage ? (
-                    <img
+                    <ReliableImage
                       src={item.demoImage}
+                      webpSrc={item.demoImageWebp}
+                      remoteFallbackSrc={item.demoImageRemoteFallback}
                       alt={item.title}
+                      width={item.demoImageWidth}
+                      height={item.demoImageHeight}
+                      loading="lazy"
+                      pictureClassName="w-full h-full block"
                       className="w-full h-full object-cover object-top group-hover:scale-110 transition-transform duration-700 ease-in-out"
-                      referrerPolicy="no-referrer"
+                      fallbackNode={
+                        <div className={`w-full h-full ${item.mockupData.bgHeader} flex flex-col items-center justify-center p-3 sm:p-4 text-center`}>
+                          <span className="text-xs sm:text-sm font-black text-white uppercase tracking-wider mb-2">
+                            {item.title}
+                          </span>
+                        </div>
+                      }
                     />
                   ) : (
                     <div className={`w-full h-full ${item.mockupData.bgHeader} flex flex-col items-center justify-center p-3 sm:p-4 text-center`}>

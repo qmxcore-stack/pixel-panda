@@ -1,6 +1,7 @@
 import React from 'react';
 import { PortfolioItem } from '../types';
 import { X, CheckCircle2, MessageCircle, ExternalLink, ArrowRight, Smartphone, ShieldCheck } from 'lucide-react';
+import { ReliableImage } from './ReliableImage';
 
 interface PortfolioModalProps {
   item: PortfolioItem | null;
@@ -54,11 +55,16 @@ export const PortfolioModal: React.FC<PortfolioModalProps> = ({ item, onClose, o
                 
                 {item.demoImage ? (
                   <div className="w-full rounded-2xl overflow-hidden border border-slate-800 shadow-lg">
-                    <img
+                    <ReliableImage
                       src={item.demoImage}
+                      webpSrc={item.demoImageWebp}
+                      remoteFallbackSrc={item.demoImageRemoteFallback}
                       alt={`${item.title} Demo`}
-                      className="w-full h-auto object-cover"
-                      referrerPolicy="no-referrer"
+                      width={item.demoImageWidth}
+                      height={item.demoImageHeight}
+                      loading="eager"
+                      pictureClassName="w-full block"
+                      className="w-full h-auto object-cover block"
                     />
                   </div>
                 ) : (

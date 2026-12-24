@@ -1,6 +1,7 @@
 import React from 'react';
 import { REVIEWS_LIST } from '../data';
 import { Star, Quote, CheckCircle } from 'lucide-react';
+import { ReliableImage } from './ReliableImage';
 
 export const ReviewsSection: React.FC = () => {
   return (
@@ -44,10 +45,21 @@ export const ReviewsSection: React.FC = () => {
 
               <div className="pt-4 mt-4 border-t border-slate-800/80 flex items-center justify-between">
                 <div className="flex items-center gap-3">
-                  <img
+                  <ReliableImage
                     src={rev.avatar}
+                    webpSrc={rev.avatarWebp}
+                    remoteFallbackSrc={rev.avatarRemoteFallback}
                     alt={rev.clientName}
+                    width={rev.avatarWidth ?? 150}
+                    height={rev.avatarHeight ?? 150}
+                    loading="lazy"
+                    pictureClassName="w-10 h-10 shrink-0 block"
                     className="w-10 h-10 rounded-full object-cover border border-emerald-500/40"
+                    fallbackNode={
+                      <div className="w-10 h-10 rounded-full bg-emerald-950 border border-emerald-500/40 flex items-center justify-center text-xs font-bold text-emerald-300 shrink-0">
+                        {rev.clientName.charAt(0)}
+                      </div>
+                    }
                   />
                   <div>
                     <h4 className="text-sm font-medium text-white leading-tight">

@@ -6,6 +6,8 @@ import { PortfolioModal } from './components/PortfolioModal';
 import { WhatsAppModal } from './components/WhatsAppModal';
 import { PortfolioItem } from './types';
 import { MessageCircle, ArrowUp } from 'lucide-react';
+import { SITE_MEDIA } from './assets/media';
+import { ReliableImage } from './components/ReliableImage';
 
 export default function App() {
   const [selectedPortfolio, setSelectedPortfolio] = useState<PortfolioItem | null>(null);
@@ -59,11 +61,16 @@ export default function App() {
           aria-label="WhatsApp Us"
         >
           <div className="relative w-7 h-7 shrink-0">
-            <img 
-              src="https://lh3.googleusercontent.com/d/1c5Q15sT_lzSoaNobObm2_a2grEavkpXX" 
-              alt="WhatsApp Logo" 
+            <ReliableImage
+              src={SITE_MEDIA.whatsappIcon.fallback}
+              webpSrc={SITE_MEDIA.whatsappIcon.webp}
+              remoteFallbackSrc={SITE_MEDIA.whatsappIcon.remoteFallback}
+              alt="WhatsApp Logo"
+              width={SITE_MEDIA.whatsappIcon.width}
+              height={SITE_MEDIA.whatsappIcon.height}
+              loading="eager"
+              pictureClassName="w-full h-full block"
               className="w-full h-full object-cover rounded-full"
-              referrerPolicy="no-referrer"
             />
             <span className="absolute -top-1 -right-1 w-3 h-3 bg-amber-400 rounded-full animate-ping"></span>
           </div>
